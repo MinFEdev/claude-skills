@@ -1,0 +1,10 @@
+# Claude Code 로컬 설정
+.claude/settings.local.json
+
+# macOS
+.DS_Store
+
+# 기타
+*.swp
+*.swo
+*~
